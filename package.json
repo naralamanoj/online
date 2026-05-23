@@ -1,0 +1,32 @@
+{
+  "name": "shopverse",
+  "version": "1.0.0",
+  "description": "ShopVerse — Enterprise-Grade Full-Stack E-Commerce Capstone Platform",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "npm run dev --workspace=client",
+    "dev:server": "npm run dev --workspace=server",
+    "build": "npm run build --workspace=client",
+    "start": "npm run start --workspace=server",
+    "seed": "npm run seed --workspace=server",
+    "lint": "npm run lint --workspace=client"
+  },
+  "keywords": [
+    "ecommerce",
+    "fullstack",
+    "nextjs",
+    "express",
+    "mongodb",
+    "capstone"
+  ],
+  "author": "ShopVerse Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
